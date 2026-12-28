@@ -1,7 +1,5 @@
-# FRAUSHIELD
- 
-**An early warning anomaly detection system for mobile money fraud targeting rural women in Kenya.**
- 
+# FRAUSHIELD: An early warning anomaly detection system for mobile money fraud targeting rural women in Kenya.
+
 BSc Data Science and Analytics final research project, United States International University-Africa (USIU-Africa), 2026.
 Author: Leona Wanjiru Kamau. ISERC approval: USIU-A/ISERC/US12265-2026 (14 Dec 2026 to 14 Dec 2027).
  
