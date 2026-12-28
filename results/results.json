@@ -1,0 +1,821 @@
+{
+  "daraja_validation": {
+    "endpoint": "STK Push",
+    "sent": 50,
+    "accepted": 50,
+    "status": "completed",
+    "first_error": null
+  },
+  "cleaning_log": {
+    "raw_rows": 138459,
+    "duplicates_removed": 4359,
+    "clean_rows": 134100,
+    "missing_values_imputed": {
+      "balance_ratio": 5304,
+      "mins_since_last": 5324,
+      "txn_velocity": 5356,
+      "sim_age_days": 5327
+    }
+  },
+  "split_summary": [
+    {
+      "split": "train",
+      "rows": 94016,
+      "fraud": 1453,
+      "fraud_%": 1.55
+    },
+    {
+      "split": "val",
+      "rows": 17968,
+      "fraud": 281,
+      "fraud_%": 1.56
+    },
+    {
+      "split": "test",
+      "rows": 22116,
+      "fraud": 344,
+      "fraud_%": 1.56
+    }
+  ],
+  "by_node": [
+    {
+      "node_id": 1,
+      "rows": 18900,
+      "fraud": 225,
+      "chama_share": 0.119,
+      "fraud_%": 1.19
+    },
+    {
+      "node_id": 2,
+      "rows": 15000,
+      "fraud": 239,
+      "chama_share": 0.199,
+      "fraud_%": 1.593
+    },
+    {
+      "node_id": 3,
+      "rows": 21600,
+      "fraud": 223,
+      "chama_share": 0.059,
+      "fraud_%": 1.032
+    },
+    {
+      "node_id": 4,
+      "rows": 16200,
+      "fraud": 302,
+      "chama_share": 0.163,
+      "fraud_%": 1.864
+    },
+    {
+      "node_id": 5,
+      "rows": 16800,
+      "fraud": 244,
+      "chama_share": 0.106,
+      "fraud_%": 1.452
+    },
+    {
+      "node_id": 6,
+      "rows": 14850,
+      "fraud": 393,
+      "chama_share": 0.278,
+      "fraud_%": 2.646
+    },
+    {
+      "node_id": 7,
+      "rows": 17550,
+      "fraud": 222,
+      "chama_share": 0.074,
+      "fraud_%": 1.265
+    },
+    {
+      "node_id": 8,
+      "rows": 13200,
+      "fraud": 230,
+      "chama_share": 0.145,
+      "fraud_%": 1.742
+    }
+  ],
+  "overall_fraud_pct": 1.5495898583146905,
+  "test_prevalence": 0.015554349792005788,
+  "test_rows": 22116,
+  "test_fraud": 344,
+  "main_table": [
+    {
+      "Model": "FEAD-IF",
+      "AUPRC": 0.5799699818280301,
+      "AUPRC 95% CI": "0.530-0.626",
+      "Macro-F1": 0.7612308489566847,
+      "Macro-F1 95% CI": "0.741-0.783",
+      "Precision": 0.45454545454545453,
+      "Recall": 0.6395348837209303,
+      "False-alarm rate": 0.012125665993018555,
+      "TP": 220.0,
+      "FP": 264.0,
+      "FN": 124.0,
+      "TN": 21508.0
+    },
+    {
+      "Model": "Centralized",
+      "AUPRC": 0.6000480722360222,
+      "AUPRC 95% CI": "0.551-0.647",
+      "Macro-F1": 0.7767017402778138,
+      "Macro-F1 95% CI": "0.757-0.798",
+      "Precision": 0.48132780082987553,
+      "Recall": 0.6744186046511628,
+      "False-alarm rate": 0.011482638250964542,
+      "TP": 232.0,
+      "FP": 250.0,
+      "FN": 112.0,
+      "TN": 21522.0
+    },
+    {
+      "Model": "Local-only",
+      "AUPRC": 0.5541213185658621,
+      "AUPRC 95% CI": "0.504-0.606",
+      "Macro-F1": 0.7563596582183025,
+      "Macro-F1 95% CI": "0.735-0.777",
+      "Precision": 0.45376344086021503,
+      "Recall": 0.6133720930232558,
+      "False-alarm rate": 0.011666360462979974,
+      "TP": 211.0,
+      "FP": 254.0,
+      "FN": 133.0,
+      "TN": 21518.0
+    },
+    {
+      "Model": "Rule",
+      "AUPRC": 0.20242722614671635,
+      "AUPRC 95% CI": "0.167-0.250",
+      "Macro-F1": 0.6684295704841122,
+      "Macro-F1 95% CI": "0.647-0.689",
+      "Precision": 0.3068432671081678,
+      "Recall": 0.40406976744186046,
+      "False-alarm rate": 0.014422193643211465,
+      "TP": 139.0,
+      "FP": 314.0,
+      "FN": 205.0,
+      "TN": 21458.0
+    },
+    {
+      "Model": "Random (fraud rate)",
+      "AUPRC": 0.015554349792005788,
+      "AUPRC 95% CI": NaN,
+      "Macro-F1": NaN,
+      "Macro-F1 95% CI": NaN,
+      "Precision": NaN,
+      "Recall": NaN,
+      "False-alarm rate": NaN,
+      "TP": NaN,
+      "FP": NaN,
+      "FN": NaN,
+      "TN": NaN
+    }
+  ],
+  "repeated_table": [
+    {
+      "p": 0.0,
+      "Model": "Centralized",
+      "AUPRC": 0.5477702419550486,
+      "AUPRC_ci": 0.033590450388912875,
+      "MacroF1": 0.7649576403625391,
+      "MacroF1_ci": 0.00953299634632976,
+      "Recall": 0.615414140107865,
+      "Recall_ci": 0.026713102547743756
+    },
+    {
+      "p": 0.0,
+      "Model": "FEAD-IF",
+      "AUPRC": 0.5239062438978329,
+      "AUPRC_ci": 0.02945024773523944,
+      "MacroF1": 0.7577786251688615,
+      "MacroF1_ci": 0.0072184393989342885,
+      "Recall": 0.6039022673132001,
+      "Recall_ci": 0.024192234471396956
+    },
+    {
+      "p": 0.0,
+      "Model": "Local-only",
+      "AUPRC": 0.5070714519063484,
+      "AUPRC_ci": 0.021757891597913796,
+      "MacroF1": 0.7521999005813771,
+      "MacroF1_ci": 0.006854973132352177,
+      "Recall": 0.5936483993861266,
+      "Recall_ci": 0.022765501122845054
+    },
+    {
+      "p": 0.2,
+      "Model": "Centralized",
+      "AUPRC": 0.43052652534198116,
+      "AUPRC_ci": 0.03321234084881747,
+      "MacroF1": 0.7346285635533139,
+      "MacroF1_ci": 0.011057971886329197,
+      "Recall": 0.48258578753988435,
+      "Recall_ci": 0.024047449234676853
+    },
+    {
+      "p": 0.2,
+      "Model": "FEAD-IF",
+      "AUPRC": 0.5185218637565708,
+      "AUPRC_ci": 0.024990013899575933,
+      "MacroF1": 0.7566626944268708,
+      "MacroF1_ci": 0.007656689509796291,
+      "Recall": 0.6020644311226121,
+      "Recall_ci": 0.024392082096251134
+    },
+    {
+      "p": 0.2,
+      "Model": "Local-only",
+      "AUPRC": 0.5070714519063484,
+      "AUPRC_ci": 0.021757891597913796,
+      "MacroF1": 0.7521999005813771,
+      "MacroF1_ci": 0.006854973132352177,
+      "Recall": 0.5936483993861266,
+      "Recall_ci": 0.022765501122845054
+    },
+    {
+      "p": 0.4,
+      "Model": "Centralized",
+      "AUPRC": 0.3407016425551988,
+      "AUPRC_ci": 0.03367105609087262,
+      "MacroF1": 0.7073503253250906,
+      "MacroF1_ci": 0.012031929209423193,
+      "Recall": 0.37431338696605804,
+      "Recall_ci": 0.026943204324467427
+    },
+    {
+      "p": 0.4,
+      "Model": "FEAD-IF",
+      "AUPRC": 0.5138914778536853,
+      "AUPRC_ci": 0.02946875029525012,
+      "MacroF1": 0.7537488245729536,
+      "MacroF1_ci": 0.007970651980710204,
+      "Recall": 0.5938855421621974,
+      "Recall_ci": 0.025636130677814544
+    },
+    {
+      "p": 0.4,
+      "Model": "Local-only",
+      "AUPRC": 0.5070714519063484,
+      "AUPRC_ci": 0.021757891597913796,
+      "MacroF1": 0.7521999005813771,
+      "MacroF1_ci": 0.006854973132352177,
+      "Recall": 0.5936483993861266,
+      "Recall_ci": 0.022765501122845054
+    },
+    {
+      "p": 0.6,
+      "Model": "Centralized",
+      "AUPRC": 0.22674396911728406,
+      "AUPRC_ci": 0.0181332786507233,
+      "MacroF1": 0.6555410450318433,
+      "MacroF1_ci": 0.006517886998083953,
+      "Recall": 0.24395233060370702,
+      "Recall_ci": 0.010833460436478117
+    },
+    {
+      "p": 0.6,
+      "Model": "FEAD-IF",
+      "AUPRC": 0.5105072763252448,
+      "AUPRC_ci": 0.017573893116846828,
+      "MacroF1": 0.755185786821305,
+      "MacroF1_ci": 0.0053170722235799175,
+      "Recall": 0.5996947390575326,
+      "Recall_ci": 0.022283812865093514
+    },
+    {
+      "p": 0.6,
+      "Model": "Local-only",
+      "AUPRC": 0.5070714519063484,
+      "AUPRC_ci": 0.021757891597913796,
+      "MacroF1": 0.7521999005813771,
+      "MacroF1_ci": 0.006854973132352177,
+      "Recall": 0.5936483993861266,
+      "Recall_ci": 0.022765501122845054
+    }
+  ],
+  "paired_diffs": [
+    {
+      "p": 0.0,
+      "metric": "AUPRC",
+      "diff": -0.023863998057215813,
+      "ci": 0.020372702196900187,
+      "t_p_value": 0.02648375445432901
+    },
+    {
+      "p": 0.0,
+      "metric": "MacroF1",
+      "diff": -0.007179015193677418,
+      "ci": 0.008281814605952053,
+      "t_p_value": 0.08152242199323255
+    },
+    {
+      "p": 0.0,
+      "metric": "Recall",
+      "diff": -0.011511872794664979,
+      "ci": 0.015800115329012356,
+      "t_p_value": 0.13371519180861802
+    },
+    {
+      "p": 0.2,
+      "metric": "AUPRC",
+      "diff": 0.08799533841458963,
+      "ci": 0.02666593385876551,
+      "t_p_value": 3.831404171815197e-05
+    },
+    {
+      "p": 0.2,
+      "metric": "MacroF1",
+      "diff": 0.022034130873557035,
+      "ci": 0.010300044602944253,
+      "t_p_value": 0.000921961300482248
+    },
+    {
+      "p": 0.2,
+      "metric": "Recall",
+      "diff": 0.11947864358272783,
+      "ci": 0.020193503495987978,
+      "t_p_value": 3.02232199644757e-07
+    },
+    {
+      "p": 0.4,
+      "metric": "AUPRC",
+      "diff": 0.17318983529848647,
+      "ci": 0.018192558043904065,
+      "t_p_value": 4.724498661834671e-09
+    },
+    {
+      "p": 0.4,
+      "metric": "MacroF1",
+      "diff": 0.0463984992478629,
+      "ci": 0.009528286908955534,
+      "t_p_value": 1.5906898718535279e-06
+    },
+    {
+      "p": 0.4,
+      "metric": "Recall",
+      "diff": 0.21957215519613937,
+      "ci": 0.019480864261577274,
+      "t_p_value": 1.0568537476343268e-09
+    },
+    {
+      "p": 0.6,
+      "metric": "AUPRC",
+      "diff": 0.2837633072079608,
+      "ci": 0.01125899918394792,
+      "t_p_value": 7.909433742708769e-13
+    },
+    {
+      "p": 0.6,
+      "metric": "MacroF1",
+      "diff": 0.09964474178946163,
+      "ci": 0.00404237409730599,
+      "t_p_value": 9.653167465173549e-13
+    },
+    {
+      "p": 0.6,
+      "metric": "Recall",
+      "diff": 0.3557424084538256,
+      "ci": 0.016898522651347187,
+      "t_p_value": 3.976920204492026e-12
+    }
+  ],
+  "subgroup_table": [
+    {
+      "Group": "Node 1",
+      "Model": "FEAD-IF",
+      "n": 3188,
+      "Fraud": 39,
+      "Recall": 0.7692307692307693,
+      "FalseAlarmRate": 0.011432200698634487,
+      "Precision": 0.45454545454545453
+    },
+    {
+      "Group": "Node 1",
+      "Model": "Centralized",
+      "n": 3188,
+      "Fraud": 39,
+      "Recall": 0.7948717948717948,
+      "FalseAlarmRate": 0.012384884090187362,
+      "Precision": 0.44285714285714284
+    },
+    {
+      "Group": "Node 2",
+      "Model": "FEAD-IF",
+      "n": 2463,
+      "Fraud": 40,
+      "Recall": 0.5,
+      "FalseAlarmRate": 0.006603384234420141,
+      "Precision": 0.5555555555555556
+    },
+    {
+      "Group": "Node 2",
+      "Model": "Centralized",
+      "n": 2463,
+      "Fraud": 40,
+      "Recall": 0.65,
+      "FalseAlarmRate": 0.0070160957490713995,
+      "Precision": 0.6046511627906976
+    },
+    {
+      "Group": "Node 3",
+      "Model": "FEAD-IF",
+      "n": 3518,
+      "Fraud": 34,
+      "Recall": 0.5294117647058824,
+      "FalseAlarmRate": 0.012342135476463834,
+      "Precision": 0.29508196721311475
+    },
+    {
+      "Group": "Node 3",
+      "Model": "Centralized",
+      "n": 3518,
+      "Fraud": 34,
+      "Recall": 0.5,
+      "FalseAlarmRate": 0.00975889781859931,
+      "Precision": 0.3333333333333333
+    },
+    {
+      "Group": "Node 4",
+      "Model": "FEAD-IF",
+      "n": 2707,
+      "Fraud": 50,
+      "Recall": 0.72,
+      "FalseAlarmRate": 0.010914565299209636,
+      "Precision": 0.5538461538461539
+    },
+    {
+      "Group": "Node 4",
+      "Model": "Centralized",
+      "n": 2707,
+      "Fraud": 50,
+      "Recall": 0.72,
+      "FalseAlarmRate": 0.010914565299209636,
+      "Precision": 0.5538461538461539
+    },
+    {
+      "Group": "Node 5",
+      "Model": "FEAD-IF",
+      "n": 2719,
+      "Fraud": 50,
+      "Recall": 0.7,
+      "FalseAlarmRate": 0.01423754215061821,
+      "Precision": 0.4794520547945205
+    },
+    {
+      "Group": "Node 5",
+      "Model": "Centralized",
+      "n": 2719,
+      "Fraud": 50,
+      "Recall": 0.72,
+      "FalseAlarmRate": 0.012738853503184714,
+      "Precision": 0.5142857142857142
+    },
+    {
+      "Group": "Node 6",
+      "Model": "FEAD-IF",
+      "n": 2431,
+      "Fraud": 63,
+      "Recall": 0.5714285714285714,
+      "FalseAlarmRate": 0.008023648648648648,
+      "Precision": 0.6545454545454545
+    },
+    {
+      "Group": "Node 6",
+      "Model": "Centralized",
+      "n": 2431,
+      "Fraud": 63,
+      "Recall": 0.6031746031746031,
+      "FalseAlarmRate": 0.0071790540540540545,
+      "Precision": 0.6909090909090909
+    },
+    {
+      "Group": "Node 7",
+      "Model": "FEAD-IF",
+      "n": 2911,
+      "Fraud": 40,
+      "Recall": 0.75,
+      "FalseAlarmRate": 0.017415534656913968,
+      "Precision": 0.375
+    },
+    {
+      "Group": "Node 7",
+      "Model": "Centralized",
+      "n": 2911,
+      "Fraud": 40,
+      "Recall": 0.8,
+      "FalseAlarmRate": 0.018460466736328805,
+      "Precision": 0.3764705882352941
+    },
+    {
+      "Group": "Node 8",
+      "Model": "FEAD-IF",
+      "n": 2179,
+      "Fraud": 28,
+      "Recall": 0.5357142857142857,
+      "FalseAlarmRate": 0.015341701534170154,
+      "Precision": 0.3125
+    },
+    {
+      "Group": "Node 8",
+      "Model": "Centralized",
+      "n": 2179,
+      "Fraud": 28,
+      "Recall": 0.5714285714285714,
+      "FalseAlarmRate": 0.012552301255230125,
+      "Precision": 0.37209302325581395
+    },
+    {
+      "Group": "Segment chama",
+      "Model": "FEAD-IF",
+      "n": 3009,
+      "Fraud": 54,
+      "Recall": 0.6296296296296297,
+      "FalseAlarmRate": 0.009475465313028765,
+      "Precision": 0.5483870967741935
+    },
+    {
+      "Group": "Segment chama",
+      "Model": "Centralized",
+      "n": 3009,
+      "Fraud": 54,
+      "Recall": 0.6666666666666666,
+      "FalseAlarmRate": 0.007106598984771574,
+      "Precision": 0.631578947368421
+    },
+    {
+      "Group": "Segment individual",
+      "Model": "FEAD-IF",
+      "n": 19107,
+      "Fraud": 290,
+      "Recall": 0.6413793103448275,
+      "FalseAlarmRate": 0.012541850454376361,
+      "Precision": 0.44075829383886256
+    },
+    {
+      "Group": "Segment individual",
+      "Model": "Centralized",
+      "n": 19107,
+      "Fraud": 290,
+      "Recall": 0.6758620689655173,
+      "FalseAlarmRate": 0.012169846415475367,
+      "Precision": 0.4611764705882353
+    }
+  ],
+  "sens_trees": [
+    {
+      "Trees": 25,
+      "Model": "Centralized",
+      "AUPRC": 0.5274583687863302
+    },
+    {
+      "Trees": 25,
+      "Model": "FEAD-IF",
+      "AUPRC": 0.5066973717979338
+    },
+    {
+      "Trees": 50,
+      "Model": "Centralized",
+      "AUPRC": 0.5655317641364538
+    },
+    {
+      "Trees": 50,
+      "Model": "FEAD-IF",
+      "AUPRC": 0.5564070018721293
+    },
+    {
+      "Trees": 100,
+      "Model": "Centralized",
+      "AUPRC": 0.5626258117567581
+    },
+    {
+      "Trees": 100,
+      "Model": "FEAD-IF",
+      "AUPRC": 0.5541498670288206
+    },
+    {
+      "Trees": 200,
+      "Model": "Centralized",
+      "AUPRC": 0.5878650787326497
+    },
+    {
+      "Trees": 200,
+      "Model": "FEAD-IF",
+      "AUPRC": 0.5609300435812768
+    }
+  ],
+  "sens_alert": [
+    {
+      "AlertRate": 0.01,
+      "Model": "FEAD-IF",
+      "MacroF1": 0.7710303399657675,
+      "Recall": 0.4563953488372093,
+      "Precision": 0.6855895196506551
+    },
+    {
+      "AlertRate": 0.01,
+      "Model": "Centralized",
+      "MacroF1": 0.7670167476170141,
+      "Recall": 0.4418604651162791,
+      "Precision": 0.6940639269406392
+    },
+    {
+      "AlertRate": 0.02,
+      "Model": "FEAD-IF",
+      "MacroF1": 0.7612308489566847,
+      "Recall": 0.6395348837209303,
+      "Precision": 0.45454545454545453
+    },
+    {
+      "AlertRate": 0.02,
+      "Model": "Centralized",
+      "MacroF1": 0.7767017402778138,
+      "Recall": 0.6744186046511628,
+      "Precision": 0.48132780082987553
+    },
+    {
+      "AlertRate": 0.03,
+      "Model": "FEAD-IF",
+      "MacroF1": 0.7291456718346253,
+      "Recall": 0.7063953488372093,
+      "Precision": 0.35319767441860467
+    },
+    {
+      "AlertRate": 0.03,
+      "Model": "Centralized",
+      "MacroF1": 0.7385781268469509,
+      "Recall": 0.7267441860465116,
+      "Precision": 0.3687315634218289
+    },
+    {
+      "AlertRate": 0.05,
+      "Model": "FEAD-IF",
+      "MacroF1": 0.6715964959316518,
+      "Recall": 0.7877906976744186,
+      "Precision": 0.23771929824561402
+    },
+    {
+      "AlertRate": 0.05,
+      "Model": "Centralized",
+      "MacroF1": 0.6778697996781267,
+      "Recall": 0.811046511627907,
+      "Precision": 0.24581497797356827
+    }
+  ],
+  "noise_stress": [
+    {
+      "Test": "Feature noise 0.0",
+      "Model": "FEAD-IF",
+      "AUPRC": 0.5799699818280301,
+      "MacroF1": 0.7612308489566847,
+      "Recall": 0.6395348837209303
+    },
+    {
+      "Test": "Feature noise 0.0",
+      "Model": "Centralized",
+      "AUPRC": 0.6000480722360222,
+      "MacroF1": 0.7767017402778138,
+      "Recall": 0.6744186046511628
+    },
+    {
+      "Test": "Feature noise 0.25",
+      "Model": "FEAD-IF",
+      "AUPRC": 0.5280002473148019,
+      "MacroF1": 0.7443885434355023,
+      "Recall": 0.5872093023255814
+    },
+    {
+      "Test": "Feature noise 0.25",
+      "Model": "Centralized",
+      "AUPRC": 0.5315726438519232,
+      "MacroF1": 0.7563312393019008,
+      "Recall": 0.6017441860465116
+    },
+    {
+      "Test": "Feature noise 0.5",
+      "Model": "FEAD-IF",
+      "AUPRC": 0.4866273444897123,
+      "MacroF1": 0.7387231545992725,
+      "Recall": 0.5697674418604651
+    },
+    {
+      "Test": "Feature noise 0.5",
+      "Model": "Centralized",
+      "AUPRC": 0.482105614465828,
+      "MacroF1": 0.7386847273062408,
+      "Recall": 0.5581395348837209
+    },
+    {
+      "Test": "Feature noise 1.0",
+      "Model": "FEAD-IF",
+      "AUPRC": 0.35679767964693276,
+      "MacroF1": 0.6990141875060459,
+      "Recall": 0.46511627906976744
+    },
+    {
+      "Test": "Feature noise 1.0",
+      "Model": "Centralized",
+      "AUPRC": 0.3088000760327057,
+      "MacroF1": 0.6881157699544692,
+      "Recall": 0.4563953488372093
+    },
+    {
+      "Test": "10% unreported fraud",
+      "Model": "FEAD-IF",
+      "AUPRC": 0.5331449007977348,
+      "MacroF1": 0.7460715020093494,
+      "Recall": 0.6419354838709678
+    },
+    {
+      "Test": "10% unreported fraud",
+      "Model": "Centralized",
+      "AUPRC": 0.5561849195295573,
+      "MacroF1": 0.7621553937161671,
+      "Recall": 0.6806451612903226
+    }
+  ],
+  "feature_importance": [
+    {
+      "Feature": "txn_velocity",
+      "AUPRC_drop": 0.4072792652043198,
+      "Std_diff_fraud_vs_normal": 3.405042489232408
+    },
+    {
+      "Feature": "balance_ratio",
+      "AUPRC_drop": 0.23312220997444943,
+      "Std_diff_fraud_vs_normal": 2.0844799100500704
+    },
+    {
+      "Feature": "new_recipient",
+      "AUPRC_drop": 0.2283016420181342,
+      "Std_diff_fraud_vs_normal": 2.216543111858393
+    },
+    {
+      "Feature": "hour",
+      "AUPRC_drop": 0.06826668802248041,
+      "Std_diff_fraud_vs_normal": -0.6945263198876833
+    },
+    {
+      "Feature": "mins_since_last",
+      "AUPRC_drop": 0.014334095016811599,
+      "Std_diff_fraud_vs_normal": -0.5820997553700844
+    },
+    {
+      "Feature": "ussd_retries",
+      "AUPRC_drop": 0.00926106634462831,
+      "Std_diff_fraud_vs_normal": -0.1022419588100509
+    },
+    {
+      "Feature": "sim_age_days",
+      "AUPRC_drop": -0.0009373236367655376,
+      "Std_diff_fraud_vs_normal": -0.17975320972319508
+    }
+  ],
+  "cei": {
+    "explained": 220,
+    "valid": 163,
+    "validity_rate": 0.740909090909091,
+    "mean_features_changed": 1.4478527607361964,
+    "median_distance": 1.6934233374842134,
+    "single_feature_share": 0.6073619631901841,
+    "top_feature_by_type": {
+      "Rapid drain": {
+        "balance_ratio": 2,
+        "hour": 7,
+        "mins_since_last": 5,
+        "txn_velocity": 35
+      },
+      "SIM swap": {
+        "balance_ratio": 16,
+        "hour": 11,
+        "mins_since_last": 1,
+        "txn_velocity": 1
+      },
+      "Social engineering": {
+        "balance_ratio": 45,
+        "hour": 2,
+        "mins_since_last": 8,
+        "txn_velocity": 30
+      }
+    },
+    "validity_by_type": {
+      "Rapid drain": 0.62,
+      "SIM swap": 0.935,
+      "Social engineering": 0.773
+    }
+  },
+  "ivr_examples": {
+    "Social engineering": "Tahadhari! Umefanya miamala mfululizo. Tafadhali subiri dakika 69 kabla ya kutuma tena. Kumbuka: Safaricom haitakuuliza PIN yako kwa simu. Usimpe mtu yeyote PIN yako.",
+    "SIM swap": "Tahadhari! Unatuma sehemu kubwa ya pesa zako. Tafadhali tuma si zaidi ya shilingi 840. Muamala huu unafanyika usiku. Tafadhali subiri hadi asubuhi. Kumbuka: Safaricom haitakuuliza PIN yako kwa simu. Usimpe mtu yeyote PIN yako.",
+    "Rapid drain": "Tahadhari! Umefanya miamala mingi ndani ya saa moja. Tafadhali subiri kabla ya kutuma tena. Muamala huu unafanyika usiku. Tafadhali subiri hadi asubuhi. Kumbuka: Safaricom haitakuuliza PIN yako kwa simu. Usimpe mtu yeyote PIN yako."
+  },
+  "scalability": {
+    "node_fit_s_mean": 0.22473193912492206,
+    "central_fit_s": 0.7131867359998978,
+    "payload_kb_mean": 37.828857421875,
+    "payload_kb_max": 51.7587890625,
+    "raw_upload_kb_mean": 321.34375,
+    "local_forest_kb_mean": 155.3779296875,
+    "scoring_ms_per_txn": 19.181386676665777,
+    "avg_tree_kb": 1.513154296875
+  }
+}
